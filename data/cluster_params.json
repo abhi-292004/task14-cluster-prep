@@ -1,0 +1,16 @@
+{
+  "features_used": [
+    "Age",
+    "AnnualIncome_INR",
+    "SpendingScore",
+    "VisitsPerMonth"
+  ],
+  "features_dropped": [
+    "CustomerID",
+    "LoyaltyPoints_noise"
+  ],
+  "scaler": "StandardScaler",
+  "chosen_k": 3,
+  "silhouette_score": 0.467,
+  "random_state": 42
+}
